@@ -45,13 +45,22 @@ El resultado queda en `salida/ingreso_por_categoria.csv`.
 José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
 
 Luis Esteban Ordoñez Erazo
+Karen Alejandra Burbano Jimenez
+=======
+José Geovanny Angulo Imbachi -HOY: America 2 - 0 Casi
+
+Luis Esteban Ordoñez Erazo
 
 Edwar Gutierrez America 4 cali 0
 ---------
+<<<<<<< HEAD
+>>>>>>> c3da8572981cf05b2314b98540df1874db66a703
+=======
 
 Magniven Mamian Zemanate
 
-
-
+Magniven Mamian Zemanate
 
 KERLY JOHANA VELASCO
+Karen Alejandra Burbano Jimenez
+>>>>>>> c8af278286dd3cb8eda90235a59ed5c1b10effa9
